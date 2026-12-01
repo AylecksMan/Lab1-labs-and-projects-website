@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts </title>
+
+    <style>
+        body {
+            background-color: #f0f2f5;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+
+        form {
+            min-height: 180px;
+        }
+
+        article, form {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+            padding: 12px 16px;
+            margin-bottom: 16px;
+            max-width: 680px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        h2 {
+            color: #050505;
+            font-size: 0.9375rem;
+            font-weight: 600;
+            margin: 0 0 4px 0;
+        }
+
+        p {
+            color: #050505;
+            font-size: 0.9375rem;
+            line-height: 1.3333;
+            margin: 8px 0 0 0;
+        }
+    </style>
+</head>
+
+<body>
+<h1> Welcome to my Posts page! </h1>
+<img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAMAAzAMBIgACEQEDEQH/xAAbAAACAwEBAQAAAAAAAAAAAAAABAECBQMGB//EAD4QAAEDAgMFBgQEBQIHAQAAAAEAAgMEEQUSIRMxQVGRBiJSYXGBFCMyoUJiscEVM0PR8HKCFiQmRMLh8Qf/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAHBEBAQEBAQEBAQEAAAAAAAAAAAERAiEyMUES/9oADAMBAAIRAxEAPwD5ShSoRAhCEAhClBCFKEAiykbkKCLIU3UIIQpshUQhCEAhCEAhSApsgqpRZFlAIKLIsghFlNkWQFlKrdGqolCBr6c0exCAQhGvJAIRZBBAuoJCFAudwKi6CUWUaoNxZUWUKLqTp6KARZWkY+M5ZGljuThZUBuLgoJsiyi6EFghRr/dRdUWui6hGl946qCboQWODGvc0hrr5SRv9FColF1W6EAhCBogfkghb2fbU5QJvjDGXX3tyg2TNfhMkuMT0uG05IYxjsoOjbtB1J9V2oa+fD+zQfS5Mz61zTnjDtMg5rUxA05/jT6s1IY58Bf8LbPqwb76WuukmsXp56ijFFijafEKFspziN0UpItcjXQ+aKwwUWNztNM2aCKVzRC9xsRutzTOIysmxnDXRxVLGNhgY01Ns8gDvq05iyTxsH+M1txvncpi66Y9Txw4xLBSQ5GHJkiZra7RoOPFdKfB6mmxOhjxCmLY5pmtIJ0Ivu8lplv/AF1TBwvcttpvOy0+6Tw2aWPCJpp3OGzr4XAvvo6/e/dJPUvXhaCmgJxjPGLU8TnR6/SdoAD0uuEmFVsVGKt9M9sBsc54A8T5L0WMMZT0NUWNDXNc2B1uOeRsh+1+i4VLpxjeNBxfsf4dKbH6QMgy/dW8w/1WLBhNdUQCeGnc+MtLg4chvTFCKabBK5jqRm3p4w9tRmdmN3DS17bir1VXPS4bgrqaUxkNmIINtcwHvvXPC+9hmMG//bs1598LMxbaXoMMrK1jpaaB0kcZGY7h6eq1YKCmj7T1pfGBR4eHTmK+hLQMrfQuS95RgWEiFztaqQks4uuLfZaEgL8W7TxDV76cloA35cpKnXy1x9kMOqXV0uM1VcRLNJQyPzOA0PC3Ky649QyVmNbHDohIW0cchZHYAANFz1IWAHG5sSL7/Na/ZsymfEzCXbT+FVGXLvvdm5crM9W/pSpwmtpKuGkqIHMnmLWxN07xJsLH1VqjBsRpWQvmpXsEz9nGTxPLyWvAX/BdlTNmzjERlLvDtWrIxOvqZauugkme6F1ZI/LfiHEC3sk666HfHaD4SWgpjQOpaj4dokvJmEzrkZhqbXIXGtwXEaKmdU1NK+OFr8jnngdwvZOYjcns45280UV9df5r960K6V8mIdro3yEs+GJALtAQ5liszq+BWq7OVA7PUVXHSAS2kfM7ab2aFvHkmcFZAaTBzI2EuNPX5swGpDxa/wCyUdT1NZgWDwUrHvkfJOAAbDTXU+gWADa1r6eavO9T0bOBuNfQVODzHMNi6opL/wBOVoubeThe6xb3F1s9khbHInn6IopZH34ARu/uOqxWaMAPJdP63fmVKEIVcwhCEHU1EhpBSF3yA/aBv5rWumYsYroax9XHNaV7Q19wCHACwuEihXQ9Fi9dFWvrWzZqh4s5zmg6cBbhuCmbGa6atjrJHsdPGCGnZi2vl7pBCbUyHq7GK6vkilqJRtIjmje1oaWnnoq4hilbiLGMq5i9jNQ0AAX56cUmhNpkM1NfU1TXtnkLg+QSOH5g3KD0XWbF6+ah+DlqC6GwaRYXcBwJ4hIoTaZHWWollihjkfmbCHCMHhc3KdosexChphT00kbYhfQxg34rNQouHaXFq6kjljp5yxkrszhlGjuY5FTSYpUU+LtxJ1pZS75gdoHtIsQfZIouhPDFf8L8bJ8BtPhXOvGJPqbcaj2Oid7PVXwc+IzNlbE8YbMInE2u+7SAPPRZSFOpswPVeLV1XXQ1dROXzQOa6LugBpBBFgPMJZlRKyq+KBBl2m0uRe7r3/VckJOZBq13aHEq+JkVTLGWscHNyxAWINwlXYjVOnq5jJ8yraWzG31AkH9glEKTmT8D1JjFfR0ctJTVBZBLfM2wO/fY8LpFCFZJBp09dDR4LPDA1/xtWcksjvpjiBvlb68VmIGl7cUKrbvgQhCIEIQgEIQgEIQgEIQgEIQgEIQgEIQEAhCEAhCEAhCEAhCEAhCEAhCEAhEny5HRyd17fqadCFXOzxDqgshVzt8Q6ozt8Q6oLIVc7fEOqM7fEOqCyFXO3xDqjO3xDqgshVzt8Q6ozs8Q6oLIVc7fEOqM7fEOqCyFXO3xDqjO3xDqgshVzt8Q6ozt8Q6oLIVc7fEOqM7fEOqCyFXO3xDqjO3xDqgshVzt8Q6ozt8Q6oLIVc7fEOqM7fEOqCyFXO3xDqjO3xDqgQxCsdXV1RVy/VNIXnyvwSuiFCKnRGihCCdEaKEIJ0RooU2QGiNEBpKsInncPugrojRXEbjwHUIETybZUFNEaLq2nkcbBpvyIsoMEg/AeiDnojRX2T7Xy6c1XIeSCNEaIsVYRvIuGmyCuiNF3ZSSut3bX3E8fTmmYcGrZMp2WQHdn0ugz0L0FPgc75tj8Oxz9xvOxv73+ydf2SrWOIfThg3gsje+48jYIa8kheol7NGLSUyZvDsnA/os+pwd7D3WuH+oEJiax0JmaimjP0FcDG8b2noi6ohdI4nSODWAlx3BNMwjEH3yUkrrC5s1AkNSr7OwBLgLpgYZWl1vhpSRvAbqFaqifT6PjcJLa5m2AHkgUcy243UBp5K4PHigPKAEXMpiGKM70qXHmgPcNxQbMFNC63et7ptlA1x7jr+5XnmyyDc5dGVdQDpIQiPTOw+MgAhwNvwlcJ8Jmy2ga4ng3OVjx4nVx/TKUyzH64G981tyBmCiqRKBVQPcwaOLGgkdU43DKeWS8JIyahmUtv5EBcoO1tUHNdU0cUrWjU7jb1WpF2qw2Zx29EImuba7idTzDgCR0VhSkmAQu77msym5s7Q35Bwtf3CrSYdDWNysZtDbeRy4X01W1/HsIDnMdmiJ1ikBD22sbgjju8jqqvdhT7yU9TE1xZ9MbiwEOuCCP8Ou/REeajpKBsxMkkxhDiC0MJ3eadkpaRkMjXRDINXZQBp5kXKtPK/D4YREQYYzlDgB3lOGMoo2D41/dY57tlm7p3kbvsg0cPwWiaxku0jF9csZIJvuFzdwHkCFqUOEUURneWT1cr3d17Ydpsh+XPeyyoceoqJkM0bhkDS1nd1JvqbDnpb0Vf8AjOoeWRUlHVF8mjbsAzE8rJ4nr01BheK/GxzzZm4fHqIqysMQtzIiI6dbrclHZ4UzZTSYZM92okhhB6Odc+6+d1OKdpBO+GfC6pkgaMzA03bcX3crLCbi1VI8uijcC4ataN/nYJsWyvc4tUYZmvDS0rD+SJuqxzNDyb6AWXmKmvrW/UxzTyc2y50tRUzykSF4H5bK6j17aanqQfltaLakrPqsJp2TEOb5q9PiU1DAXRxMdYaF2hP2WJWY1VTzl8p727QkaIYxqeofTytljy5hzF02zGq9kokjqHMINxltos5Cw6bW9Fi+IV9ZGZ67Zyubk2zu4NNQDl89L+aTqJKqvs973Skb9o/Uetys9rjuuu0Rkb9LiAfCqjpHQzvN7ADyc0/uujsJnAvfq0hdcObM+XWRzR+q1J5XsjyBu7e4jVE15qWF8Rs8dFVrQd9wnK2QuOV51SVzdFNQUzJD9dj5p9mGxPbYy2d5FZsMhBHdv7rSp5W6W0KCxwKoP8vv+gKqMJr4j8unL/8ASR+m9aENdPF9Lh7aLVpsYljy7UwuB8bQb++9M1na86IcVhaWijLWk3yvjuudTUV9TLTisha6On3RZQwEcb8dV7UY1TFpPw1M48LRgJGpxlr+7EyOMAcGDVMXXk/4ZPLd7dnGScwZm3D2VoMKnmqHxtfYsFy4ArXkmfU52hmfPxI1Pun3YXXx0AbR0b3B2sj2i5PlpqqmsjDsElqarYGR7iQbNcbeiaq+yFcwtDHOJsbtIuW24G3tqtfAc7Jz3PnM1DXR6j7XC9LirIpGRVEbo2VDmgMDAbDyIA+6Jr5pU9mqymDnyd5njY02P24cinMLkxXNBSCvDYIyMjHhpsL8CV9JwOlxDGWiUUzopWAND2R5SbX1B9/fkvRRx0uHjLWRlzxYmOaMF1+Yda56pkXayMGppK1svxFmumBD5M+eSRvIuvey0JMMoMPLpWwQ5nMAylgvZdG4pC8OIzRNtYOavMY/2iiAyxSlz7fVwKskn4m15rH8LhkrJaicC2a4F7LzkklPA+0bHA+WoT2J1b6sOkdLoDuWKJhC8OdqOXBRXaqrHywbPJlINxY2XbBuytfjVH8bFUU0DHOLWid5BdbiLDde49iseokDnOLR3TwXsOxsYmwe9QHPDZXNj757rdDYe5cfdZqx4JCEKqmMAvAde3kmG2Di1uYAcSVwaLG67wM2kgbz8kGrhTbSHKTfzNwtKusyFuaxsNbcUjBIyIR7udtL/wCf+1wr6x82ci4B3BVnGRI7M4u5qoI4osb2O9D2lhs5pB81GnSMgG996ZYRYan2SCnMeZQPuc0fiI9So25ZazyUlc81VEajKuS9xa+5b1Ng1fJHFNXllLSyasllkazOByXj2k5hrxW1Q4lK2XPUxGVua9idB6BUbNXilThEscWFQ08r3MD/AIg2mzA3Asb24FTH2o7Wg5s0bh4XU7bfonI67CcQkYajD4xJfWSJxY63LTQ+62oafCyWthnqYmuJ+uQHQe3mExm1nUHaSoxJ8gxbBnGWGF7xNSvykZWk2IPpvB9lgQdsMYje51DFGx7973tLyR7r6v2YpqKlryZHslH0t0Bu0jW9kuzs/hkbp44Y49iyeRsQDf6eY2Htu9lTXgqTtp2z7ggqWMYzczYtseoX03CsYnxLsxTntE1j6iUua4BpAtc2I4jgsFlFSQVHyadpubNulsYxuFj2wF755W7oYWE29TuCDBrsYq8PrKigmlzmJ5DXON8zTqD7grz9diO0cXnKdb710xptVPiEtVUXa9wHdtuAWHNnNwSLIph1XtGubew5JeQc7Lg1u9Ba927osrA9wOh3LZbXzUWH0DIHFofC55txO1eP0AWPsnDU62TuMuyTU9M0Ammp2RPsfxb3fdxUWMpSoQqOkQu6xTMcQzjKTcG4tvSjNHBMRSZHB2mnNEaGzc1sjHC+pN+Lr8/uk3Ne3R18w0AK7U9c1kl3sBF76BdwRWHNI4RxtuGvsLm34QPf7IE4KR9TLlOzY1ou+Rx7rBzP9lbEJGzTAU7HGCKNsUbnCznAcT6kkp0szQbNrAGNbmyb7k8XE7yqNeYbXYbW3gWH3CGs5tFM6xsGjmSu7MLkeBZwPo0p19YyNmkTiRrcE/8AxXppa2Yg0VP3uJAH6IFWYDVvbmiLDw72iSdSSRTOinblc02IXqZcBxurzF4kklbq5gPeH+BJtwrM75k4Gnez7xby/ZBkRQhu4Ap6BuipXxmje0gNmjdq17Tb2XOOtkbqyJotzeg2aaEM1GpK06KQNlHcvbkV5tmJzeGnb5l6ZjxOYbqqmYT+QlXWce+wKoyVQfIbMPFeihihuZGPu9xN18ngxatDrtxWnbfdeI2WxTY5jAs1mL4W5p4SMsFdMfSKagp3d9x7xGpHALSlwembTuLWxNuLEhoGb1K+c0eK9oHPzE4dLw+XWAdBZawxfG8hM2HV5aN7mEPBH+w3QZfbbDG2zstnAsbcl82nizON/qBsvomNYmJ2Fghma8jvB8TgR1C8VLBaV7xexOvIclKM7ZBrWuLR1XWfJGw5WtOvPVO1cNmktZlyjNv+4+3VZEjxmOUFqjTvSPj25mLflQnOf/H72WZK90kjnyaucblO1I2NHCwHvTjauHIXIH6E9EiQioQhCAupuqoQdWG5sTYHQpieQsnAAsxos1vkk10bL3bPGYfcIGo61zCTvB0IKZgnbM0CRujTpdyzflut3i0ciF1jc5p7pY7/AHAfqiPQx0UUsTiCHa3NjuSznRxODWR2f4g6xH3SMVTVRts1j7cwL3QJJyLmCUk8chRHrMH7ZTYfTzU9aX1Gxj/5V7xdw/KTrccjw1XncVxeoxnGDUxxNZNJYZWC2Y7vc2sPZc4pJG22sTWg7zI4NPQm6ae6mLDKAJHRWf3RlB996KzK5r4qaNszMsuYkgixHD9VnJuvqpa+pfPJq9xSpY4fU0j1RQNV2ia64yG5Om9UiaC8Ai/kuj2n6GixG+yI1KChqKiOSSGkdLBEM0rhvHn7J6lo3yRzZp442NZnaT3jY8dN+um+/ktvs9WR4V2MriJMtbWPFIwg2c1mW7yPUG3uVk0r4442RTMhkzd5zZAdRyB5hAw/BHRCGrZIW07wAe48tJ56AFaOzmoi1zKoMZfQsc5pH+eiSmraeKHLHBHKL7pDcgeqWrsXL4hGxmQcgLHqrqY74j2pxYNfTsrZ3M+k5vxe6zXVTpAXv0fbcAlYnbSqjEh0c6wuuT6hpJseChjrPPJIxwd+FoA9OaUoqGqxCodBSNzObq5xNg0cyVEsriDbkAva/wD5rhBbVSYlVgNgbTOdG0n+YdO8RyaLnXebIrx2PQPocSno5hldEGNAPhyC32ssslaPaLETi2NVlcf6z7tvyAsPsFmor//Z">
+
+<form action="#">
+
+    <label for="userID">Select User:</label>
+    <select id="userID">
+        <option value="">--Please choose an option--</option>
+        <option value="1">User 1</option>
+        <option value="2">User 2</option>
+        <option value="3">User 3</option>
+        <option value="4">User 4</option>
+        <option value="5">User 5</option>
+        <option value="6">User 6</option>
+        <option value="7">User 7</option>
+    </select>
+
+    <button type="button" id="filterBtn">Filter</button>
+
+    <br><br>
+
+    <label for="displayUserID">Enter User ID:</label>
+    <input type="number" id="displayUserID" min="1" max="10">
+
+    <button type="button" id="displayUserBtn">Display User Posts</button>
+
+    <br><br>
+
+    <label for="postID">Enter Post ID:</label>
+    <input type="number" id="postID" min="1" max="100">
+
+    <button type="button" id="findBtn">Find</button>
+
+</form>
+
+<script>
+    //defining the array, empty
+    let postArray = []
+
+    let userID = document.createElement("p");
+    
+
+    //function to async load the api and posts
+    let getPosts = async() => {
+        // try to fetch the api, await to make sure its all loaded
+        try{let data=await fetch('https://jsonplaceholder.typicode.com/posts');
+            // making data the waited for data from the json in api
+            data = await data.json();
+            //makes the original postArray have data
+            postArray = data;
+            //outputting the postarray into a table in the console
+            console.table(postArray);
+            //
+            console.log(postArray[0.]);
+            userID = postArray[0].userID;
+            
+            
+            
+            
+            //if theres an error, return what that error is
+        }catch{(error)
+            console.log(error)}
+    }
+    //calling the function above
+    getPosts();
+
+    
+</script>
+
+</body>
+</html>
