@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DIY Catalogue Search</title>
+</head>
+<body>
+    <H1>DIY Part Search</H1>
+    <h2 id="Part">Part ID loading...</h2>
+    <p>Part Name: <span id="Name">Loading...</span></p>
+    <p>Price: <span id="Price">Loading...</span></p>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
+    <script>
+        const firebaseConfig = {
+
+        };
+
+
+        // Initialize Firebase
+
+        // Connect to Firebase
+        firebase.initializeApp(firebaseConfig);
+
+        // Connect to Authentication and Firestore
+        const auth = firebase.auth();
+        const db = firebase.firestore();
+        const part = document.getElementById("part");
+        const price = document.getElementById("price");
+        const name = document.getElementById("name");
+
+
+
+        auth.onAuthStateChanged(async function(user) {
+
+            if (user === null) {
+                window.location.href = "login.html";
+                return;
+            }
+
+            try {
+                const snapshot = await db.collection("")
+                    .doc(user.uid)
+                    .get();
+
+                if (snapshot.exists) {
+                    document.getElementById("")
+                        .textContent = snapshot.data().name;
+
+                    document.getElementById("")
+                        .textContent = snapshot.data().grade;
+                } else {
+                    console.log("Account record not found.");
+                }
+
+            } catch (error) {
+                console.error(error);
+            }
+        });
+    </script>
+</body>
+</html>
