@@ -6,15 +6,27 @@
 </head>
 <body>
     <H1>Commercial Part Search</H1>
-    <h2 id="part">Part ID loading...</h2>
-    <p>Part Name: <span id="name">Loading...</span></p>
-    <p>Price: <span id="price">Loading...</span></p>
+    <h2 id="Name">...</h2>
+    <p>Business: <span id="bus">Loading...</span></p>
+    <p>Balance: <span id="bal">Loading...</span></p>
 
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
     <script>
         const firebaseConfig = {
+
+            apiKey: "AIzaSyDNefSD5lQe5fxd3GKZHqyIgv7kx9oW6C8",
+
+            authDomain: "project2-33ff7.firebaseapp.com",
+
+            projectId: "project2-33ff7",
+
+            storageBucket: "project2-33ff7.firebasestorage.app",
+
+            messagingSenderId: "73315791973",
+
+            appId: "1:73315791973:web:bdef9f79dd640d8994c28c"
 
         };
 
@@ -27,9 +39,9 @@
         // Connect to Authentication and Firestore
         const auth = firebase.auth();
         const db = firebase.firestore();
-        const part = document.getElementById("part");
-        const price = document.getElementById("price");
         const name = document.getElementById("name");
+        const bal = document.getElementById("bal");
+        const bus = document.getElementById("bus");
 
 
 
