@@ -15,8 +15,8 @@
 <h1>Arcade Part Inventory</h1>
 <p>*Parts differ by Commercial and DIY</p>
 <form>
-    <label for="UID:">UID:</label>
-    <input type="uid" id="uid">
+    <label for="email:">Email:</label>
+    <input type="email" id="email">
 
     <br><br>
     <label for="password:">Password:</label>
@@ -66,10 +66,22 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
 
+
+
 <script>
     const firebaseConfig = {
 
+        apiKey: "AIzaSyDNefSD5lQe5fxd3GKZHqyIgv7kx9oW6C8",
 
+        authDomain: "project2-33ff7.firebaseapp.com",
+
+        projectId: "project2-33ff7",
+
+        storageBucket: "project2-33ff7.firebasestorage.app",
+
+        messagingSenderId: "73315791973",
+
+        appId: "1:73315791973:web:bdef9f79dd640d8994c28c"
 
     };
 
@@ -85,17 +97,17 @@
     const log = document.getElementById('log');
     const message = document.getElementById('message');
 
-    log.addEventListener('click', async() => {
+    log.addEventListener('click', async () => {
         try {
             const cred = await auth.signInWithEmailAndPassword(
                 email.value.trim(), password.value);
             const uid = cred.user.uid;
             const userDoc = await db.collection("users").doc(uid).get();
-            const role = userDoc.data().role;
-            if (role === "faculty") {
-                window.location.href = "faculty.html";
+            const Role = userDoc.data().Role;
+            if (Role === "Comm") {
+                window.location.href = "Commercial.html";
             } else {
-                window.location.href = "student.html";
+                window.location.href = "DIY.html";
             }
         } catch (error) {
             message.textContent = "Login failed. Check your details.";

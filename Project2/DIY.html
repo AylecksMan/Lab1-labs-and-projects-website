@@ -15,9 +15,32 @@
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 
     <script>
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+
+
+        // https://firebase.google.com/docs/web/setup#available-libraries
+
+
+        // Your web app's Firebase configuration
+
         const firebaseConfig = {
 
+            apiKey: "AIzaSyDNefSD5lQe5fxd3GKZHqyIgv7kx9oW6C8",
+
+            authDomain: "project2-33ff7.firebaseapp.com",
+
+            projectId: "project2-33ff7",
+
+            storageBucket: "project2-33ff7.firebasestorage.app",
+
+            messagingSenderId: "73315791973",
+
+            appId: "1:73315791973:web:bdef9f79dd640d8994c28c"
+
         };
+
+        const app = initializeApp(firebaseConfig);
+
 
 
         // Initialize Firebase
