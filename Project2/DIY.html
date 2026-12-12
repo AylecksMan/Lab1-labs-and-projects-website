@@ -3,26 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <title>DIY Catalogue Search</title>
+    <link rel="stylesheet" href="css/store.css">
+
 </head>
 <body>
     <H1>DIY Part Search</H1>
-    <h2 id="Part">Part ID loading...</h2>
-    <p>Part Name: <span id="Name">Loading...</span></p>
-    <p>Price: <span id="Price">Loading...</span></p>
+    <h2 id="name">...</h2>
+    <br><br>
+    <h2>List of machines to buy their parts:</h2>
+    <h3>Keep in mind DIY users selection is LIMITED</h3>
+    <p>For more options, consider applying for a commercial account.</p>
+
+    <section class="wrapper">
+
+        <article>
+            <img class="flip" src="https://www.arcadeclub.co.uk/cdn/game-library/jubeat/480/jubeat_screenshot_001_@480.jpg" alt="Jubeat">
+            <div class="description">
+                <h3>JuBeat</h3>
+                <p></p>
+            </div>
+
+
+        </article>
+
+        <article>
+            <img class="flip" src="https://preview.redd.it/what-do-you-think-about-the-new-silver-cabinet-v0-si9v4guwpmcg1.jpeg?auto=webp&s=22b596bf051092d676fba95a29a7325b2367f0f8" alt="DanceDanceRevolution">
+            <div class="description">
+                <h3>Dance Dance Revolution</h3>
+                <p></p>
+            </div>
+
+
+        </article>
+
+
+        <article>
+            <img class="flipndip" src="https://iidx.org/assets/img/cab/lm.png" alt="BeatMania IIDX">
+            <div class="description">
+                <h3>BeatMania IIDX</h3>
+                <p></p>
+            </div>
+
+
+        </article>
+
+    </section>
 
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 
     <script>
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
-
-
-        // https://firebase.google.com/docs/web/setup#available-libraries
-
-
-        // Your web app's Firebase configuration
-
         const firebaseConfig = {
 
             apiKey: "AIzaSyDNefSD5lQe5fxd3GKZHqyIgv7kx9oW6C8",
@@ -39,7 +70,7 @@
 
         };
 
-        const app = initializeApp(firebaseConfig);
+        firebase.initializeApp(firebaseConfig);
 
 
 
@@ -51,8 +82,6 @@
         // Connect to Authentication and Firestore
         const auth = firebase.auth();
         const db = firebase.firestore();
-        const part = document.getElementById("part");
-        const price = document.getElementById("price");
         const name = document.getElementById("name");
 
 
@@ -65,16 +94,13 @@
             }
 
             try {
-                const snapshot = await db.collection("")
+                const snapshot = await db.collection("users")
                     .doc(user.uid)
                     .get();
 
                 if (snapshot.exists) {
-                    document.getElementById("")
-                        .textContent = snapshot.data().name;
+                    document.getElementById("name").textContent = snapshot.data().name;
 
-                    document.getElementById("")
-                        .textContent = snapshot.data().grade;
                 } else {
                     console.log("Account record not found.");
                 }
