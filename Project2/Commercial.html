@@ -131,11 +131,36 @@
                 window.location.href = "login.html";
                 return;
             }
+            try {
+                const snapshot = await db.collection("users")
+                    .doc(user.uid)
+                    .get();
+
+                if (snapshot.exists) {
+
+
+                    const role = snapshot.data().role;
+
+                    console.log("get role:", role);
+                    console.log("Role match", role === "comm");
+
+                    if (role !== "comm") {
+                        window.location.href = "login.html";
+                        return;
+                    }
+
+                }
+
+            } catch (error) {
+                console.error(error);
+                window.location.href = "login.html";
+            }
 
             try {
                 const snapshot = await db.collection("comm")
                     .doc(user.uid)
                     .get();
+
 
                 if (snapshot.exists) {
                     document.getElementById("name").textContent = snapshot.data().name;

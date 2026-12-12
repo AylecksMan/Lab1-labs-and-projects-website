@@ -98,15 +98,30 @@
                     .get();
 
                 if (snapshot.exists) {
+
+
+                    const role = snapshot.data().role;
+
+                    console.log("get role:", role);
+                    console.log("Role match", role === "diy");
+
+                    if (role !== "diy") {
+                        window.location.href = "login.html";
+                        return;
+                    }
+
                     document.getElementById("name").textContent = snapshot.data().name;
 
                 } else {
                     console.log("Account record not found.");
+                    window.location.href = "login.html";
                 }
 
             } catch (error) {
                 console.error(error);
+                window.location.href = "login.html";
             }
+
         });
     </script>
 </body>

@@ -98,8 +98,8 @@
                 email.value.trim(), password.value);
             const uid = cred.user.uid;
             const userDoc = await db.collection("users").doc(uid).get();
-            const Role = userDoc.data().Role;
-            if (Role === "Comm") {
+            const role = userDoc.data().role;
+            if (role === "comm") {
                 window.location.href = "Commercial.html";
             } else {
                 window.location.href = "DIY.html";
