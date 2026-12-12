@@ -6,7 +6,7 @@
 </head>
 <body>
     <H1>Commercial Part Search</H1>
-    <h2 id="Name">...</h2>
+    <h2 id="name">Loading...</h2>
     <p>Business: <span id="bus">Loading...</span></p>
     <p>Balance: <span id="bal">Loading...</span></p>
 
@@ -53,16 +53,16 @@
             }
 
             try {
-                const snapshot = await db.collection("")
+                const snapshot = await db.collection("comm")
                     .doc(user.uid)
                     .get();
 
                 if (snapshot.exists) {
-                    document.getElementById("")
-                        .textContent = snapshot.data().name;
+                    document.getElementById("name").textContent = snapshot.data().name;
+                    document.getElementById("bal").textContent = snapshot.data().bal;
+                    document.getElementById("bus").textContent = snapshot.data().bus;
 
-                    document.getElementById("")
-                        .textContent = snapshot.data().grade;
+
                 } else {
                     console.log("Account record not found.");
                 }
